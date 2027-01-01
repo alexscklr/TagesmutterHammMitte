@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Falls du eine Sitemap hast:
 Sitemap: https://iblpmuiruuragdkvurcr.supabase.co/functions/v1/sitemap
